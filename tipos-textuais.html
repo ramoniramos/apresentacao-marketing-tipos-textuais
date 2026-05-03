@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Tipos Textuais no Marketing</title>
+
+<style>
+body {
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  overflow:hidden;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+/* SLIDES */
+.slide {
+  display:none;
+  height:100vh;
+  padding:60px;
+  color:white;
+  position:relative;
+  animation: fade 0.6s ease;
+}
+
+.active { display:block; }
+
+@keyframes fade {
+  from {opacity:0; transform:translateX(30px);}
+  to {opacity:1; transform:translateX(0);}
+}
+
+h1 {
+  font-size:38px;
+  background: linear-gradient(90deg, #22c55e, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+p, li {
+  font-size:20px;
+  line-height:1.6;
+}
+
+/* CARD MODERNO */
+.card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  padding:30px;
+  border-radius:20px;
+  width:60%;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+
+/* IMAGEM */
+img {
+  position:absolute;
+  right:60px;
+  bottom:60px;
+  width:320px;
+  border-radius:15px;
+  opacity:0.9;
+}
+
+/* BOTÕES */
+.controls {
+  position:fixed;
+  bottom:20px;
+  right:20px;
+}
+
+button {
+  padding:12px 18px;
+  margin:5px;
+  border:none;
+  border-radius:10px;
+  background: linear-gradient(90deg, #7c3aed, #22c55e);
+  color:white;
+  cursor:pointer;
+  font-size:16px;
+  transition:0.3s;
+}
+
+button:hover {
+  transform:scale(1.05);
+}
+
+/* INDICADOR */
+.indicator {
+  position:fixed;
+  bottom:20px;
+  left:20px;
+  color:#ccc;
+}
+</style>
+</head>
+
+<body>
+
+<!-- SLIDES -->
+
+<div class="slide active">
+<h1>Tipos Textuais no Marketing</h1>
+<div class="card">
+<p><strong>Disciplina:</strong> Português</p>
+<p><strong>Curso:</strong> Técnico em Marketing</p>
+<p><strong>Professora:</strong> Ramoni Ramos Mauricio</p>
+</div>
+</div>
+
+<div class="slide">
+<h1>Por que estudar isso?</h1>
+<div class="card">
+<p>No marketing, não basta escrever bem.</p>
+<p>É preciso escolher o tipo textual adequado.</p>
+<ul>
+<li>emocionar</li>
+<li>informar</li>
+<li>convencer</li>
+<li>levar à ação</li>
+</ul>
+</div>
+<img src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b">
+</div>
+
+<div class="slide">
+<h1>Texto Narrativo</h1>
+<div class="card">
+<p><strong>Conta uma história.</strong></p>
+<p>Cria conexão emocional com o cliente.</p>
+<p><strong>Exemplo:</strong> “João mudou de vida...”</p>
+</div>
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+</div>
+
+<div class="slide">
+<h1>Texto Descritivo</h1>
+<div class="card">
+<p><strong>Descreve características.</strong></p>
+<p>Mostra qualidades do produto.</p>
+<p><strong>Exemplo:</strong> “Alta resolução e design moderno.”</p>
+</div>
+<img src="https://images.unsplash.com/photo-1512499617640-c2f999018b72">
+</div>
+
+<div class="slide">
+<h1>Texto Injuntivo</h1>
+<div class="card">
+<p><strong>Dá comandos.</strong></p>
+<p>Leva o cliente à ação.</p>
+<p><strong>Exemplo:</strong> “Compre agora!”</p>
+</div>
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+</div>
+
+<div class="slide">
+<h1>Texto Expositivo</h1>
+<div class="card">
+<p><strong>Explica informações.</strong></p>
+<p>Apresenta funcionamento do produto.</p>
+<p><strong>Exemplo:</strong> “Tecnologia que melhora desempenho.”</p>
+</div>
+<img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40">
+</div>
+
+<div class="slide">
+<h1>Texto Argumentativo</h1>
+<div class="card">
+<p><strong>Defende uma ideia.</strong></p>
+<p>Convence o consumidor.</p>
+<p><strong>Exemplo:</strong> “Melhor custo-benefício.”</p>
+</div>
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+</div>
+
+<div class="slide">
+<h1>Aplicação no Marketing</h1>
+<div class="card">
+<p>Uma campanha usa vários tipos:</p>
+<ul>
+<li>História (narrativo)</li>
+<li>Descrição (descritivo)</li>
+<li>Convencimento (argumentativo)</li>
+<li>Ação (injuntivo)</li>
+</ul>
+</div>
+</div>
+
+<div class="slide">
+<h1>Tipo x Gênero</h1>
+<div class="card">
+<p><strong>Tipo:</strong> estrutura</p>
+<p><strong>Gênero:</strong> formato real</p>
+<p>Ex: post, anúncio, propaganda</p>
+</div>
+</div>
+
+<div class="slide">
+<h1>Conclusão</h1>
+<div class="card">
+<p>Dominar os tipos textuais = comunicar melhor + vender mais</p>
+</div>
+</div>
+
+<!-- CONTROLES -->
+<div class="controls">
+<button onclick="prevSlide()">◀ Anterior</button>
+<button onclick="nextSlide()">Próximo ▶</button>
+</div>
+
+<div class="indicator" id="indicator"></div>
+
+<script>
+let index = 0;
+const slides = document.querySelectorAll('.slide');
+const indicator = document.getElementById("indicator");
+
+function showSlide(i){
+  slides[index].classList.remove('active');
+  index = (i + slides.length) % slides.length;
+  slides[index].classList.add('active');
+  indicator.innerText = (index+1) + " / " + slides.length;
+}
+
+function nextSlide(){ showSlide(index+1); }
+function prevSlide(){ showSlide(index-1); }
+
+// teclado
+document.addEventListener("keydown", function(e){
+  if(e.key === "ArrowRight") nextSlide();
+  if(e.key === "ArrowLeft") prevSlide();
+});
+
+// iniciar indicador
+showSlide(0);
+</script>
+
+</body>
+</html>
